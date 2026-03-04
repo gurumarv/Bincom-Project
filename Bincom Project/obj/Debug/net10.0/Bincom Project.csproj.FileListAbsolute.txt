@@ -1,0 +1,14 @@
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\bin\Debug\net10.0\Bincom Project.exe
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\bin\Debug\net10.0\Bincom Project.deps.json
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\bin\Debug\net10.0\Bincom Project.runtimeconfig.json
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\bin\Debug\net10.0\Bincom Project.dll
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\bin\Debug\net10.0\Bincom Project.pdb
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\Bincom Project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\Bincom Project.AssemblyInfoInputs.cache
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\Bincom Project.AssemblyInfo.cs
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\Bincom Project.csproj.CoreCompileInputs.cache
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\Bincom Project.dll
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\refint\Bincom Project.dll
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\Bincom Project.pdb
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\Bincom Project.genruntimeconfig.cache
+C:\Users\igmar\Desktop\Work\Bincom Project\Bincom Project\Bincom Project\obj\Debug\net10.0\ref\Bincom Project.dll
